@@ -2,11 +2,12 @@
 # The Docker ACAP application
 
 > [!WARNING]
-> **Archived and deprecated**
+> **Archived**
 >
-> This repository is archived and no longer actively maintained. The system prerequisites required to run these tools are no longer included in AXIS OS 13.
-> The tools may continue to work on a limited number of legacy products until the end of the LTS 2026 support period, but will receive no further updates.
-> Developers should migrate to the [ACAP Native SDK examples](https://github.com/AxisCommunications/acap-native-sdk-examples) to ensure compatibility with newer AXIS OS versions.
+> This repository is archived and no longer actively maintained.
+> The system prerequisites required to run this application are no longer included in AXIS OS 13.
+> Developers should migrate to the ACAP Native SDK and the current ACAP development workflow
+> to ensure compatibility with newer AXIS OS versions. See more information in [ACAP documentation](https://developer.axis.com/acap/)
 
 The Docker ACAP application, from here on called the application, provides the means to run Docker on
 a compatible Axis device.
