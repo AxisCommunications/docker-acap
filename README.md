@@ -15,12 +15,12 @@ a compatible Axis device.
 <!-- omit in toc -->
 ## Notable Releases
 <!-- markdownlint-disable MD013 -->
-| Release                 | AXIS OS min. version | Dockerd version | Type     | Comment                                    |
-| ----------------------: | -------------------: | --------------: |----------|--------------------------------------------|
-| [4.0.0][latest-release] | 12.0                 | 29.8.1          | rootless | Latest release                             |
-| [3.0.0][3.0.3-release]  | 11.10                | 26.0.0          | rootless | Legacy release, rootless, AXIS OS 2024 LTS |
-| [2.0.0][2.0.0-release]  | 11.9                 | 26.0.0          | rootful  | Legacy release AXIS OS 2024 LTS            |
-| [1.5.0][1.5.0-release]  | 10.12                | 26.0.0          | rootful  | Legacy release AXIS OS 2022 LTS            |
+| Release                 | AXIS OS min. version | Dockerd version | Type     | Comment                         |
+| ----------------------: | -------------------: | --------------: |----------|---------------------------------|
+| [4.0.0][latest-release] | 12.0                 | 29.8.1          | rootless | Latest release AXIS OS 2026 LTS |
+| [3.0.0][3.0.3-release]  | 11.10                | 26.0.0          | rootless | Legacy release AXIS OS 2024 LTS |
+| [2.0.0][2.0.0-release]  | 11.9                 | 26.0.0          | rootful  | Legacy release AXIS OS 2024 LTS |
+| [1.5.0][1.5.0-release]  | 10.12                | 26.0.0          | rootful  | Legacy release AXIS OS 2022 LTS |
 
 <!-- markdownlint-enable MD013 -->
 > [!IMPORTANT]
@@ -114,9 +114,6 @@ Selector.
 From AXIS OS 12.0, only products with architecture `aarch64` that
 existed before this release are supported. This
 [query][product-selector-container] lists products that cover both.
-
-In AXIS OS 11.11, both architectures `aarch64` and `armv7hf` are supported and
-are found with this [query][product-selector-container-11-11].
 
 ## Substitutions
 
@@ -524,8 +521,7 @@ Take a look at the [CONTRIBUTING.md](CONTRIBUTING.md) file.
 [docker-proxy]: https://docs.docker.com/config/daemon/systemd/#httphttps-proxy
 [latest-release]: https://github.com/AxisCommunications/docker-acap/releases/latest
 [object-detector-python]: https://github.com/AxisCommunications/acap-computer-vision-sdk-examples/tree/main/object-detector-python
-[product-selector-container-11-11]: https://www.axis.com/support/tools/product-selector/shared/%5B%7B%22index%22%3A%5B10%2C2%5D%2C%22value%22%3A%22Yes%22%7D%5D
-[product-selector-container]: https://www.axis.com/support/tools/product-selector/shared/%5B%7B%22index%22%3A%5B10%2C0%5D%2C%22value%22%3A%22ARTPEC-8%22%7D%2C%7B%22index%22%3A%5B10%2C2%5D%2C%22value%22%3A%22Yes%22%7D%5D
+[product-selector-container]: https://www.axis.com/support/tools/product-selector/shared/%7B%22ContainerSupport%22:true,%22SystemOnChip%22:%22ARTPEC-8%22%7D
 [sd-card-standards]: https://www.sdcard.org/developers/sd-standard-overview/
 [signing-documentation]: https://axiscommunications.github.io/acap-documentation/docs/faq/security.html#sign-acap-applications
 [vapix]: https://www.axis.com/vapix-library/
